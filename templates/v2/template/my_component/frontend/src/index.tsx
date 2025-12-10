@@ -2,10 +2,7 @@ import { Component, ComponentArgs } from "@streamlit/component-v2-lib";
 import { StrictMode } from "react";
 import { createRoot, Root } from "react-dom/client";
 
-import MyComponent, {
-  MyComponentDataShape,
-  MyComponentStateShape,
-} from "./MyComponent";
+import JsonEditor from "./JsonEditor"
 
 // Handle the possibility of multiple instances of the component to keep track
 // of the React roots for each component instance.
@@ -59,3 +56,4 @@ const MyComponentRoot: Component<
 };
 
 export default MyComponentRoot;
+export { default } from "./JsonEditor"
